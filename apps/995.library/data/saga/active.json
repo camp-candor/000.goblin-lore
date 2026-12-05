@@ -1,5 +1,5 @@
 {
-  "sagaId": "saga-fs-1796067002600_uykvn",
+  "sagaId": "saga-fs-1796501044465_pcvob",
   "sourceDir": "D:\\trellis\\995.library\\apps\\995.library",
   "status": "RUNNING",
   "targetsCompleted": [
@@ -10,35 +10,35 @@
   ],
   "targetsFailed": [],
   "backups": {
-    "D:\\trellis\\000.artists-dashboard\\apps\\995.library": "D:\\trellis\\000.artists-dashboard\\apps\\.tmp_backup_995_library_1796067002681_z3evg",
-    "D:\\trellis\\000.cauldron-dashboard\\apps\\995.library": "D:\\trellis\\000.cauldron-dashboard\\apps\\.tmp_backup_995_library_1796067016968_1w2qx",
-    "D:\\trellis\\000.contact-bot\\apps\\995.library": "D:\\trellis\\000.contact-bot\\apps\\.tmp_backup_995_library_1796067024772_h2weq",
-    "D:\\trellis\\000.goblin-gringotts\\apps\\995.library": "D:\\trellis\\000.goblin-gringotts\\apps\\.tmp_backup_995_library_1796067033070_jkiu7"
+    "D:\\trellis\\000.artists-dashboard\\apps\\995.library": "D:\\trellis\\000.artists-dashboard\\apps\\.tmp_backup_995_library_1796501045465_pglzk",
+    "D:\\trellis\\000.cauldron-dashboard\\apps\\995.library": "D:\\trellis\\000.cauldron-dashboard\\apps\\.tmp_backup_995_library_1796501046768_o4d51",
+    "D:\\trellis\\000.contact-bot\\apps\\995.library": "D:\\trellis\\000.contact-bot\\apps\\.tmp_backup_995_library_1796501047926_cwq15",
+    "D:\\trellis\\000.goblin-gringotts\\apps\\995.library": "D:\\trellis\\000.goblin-gringotts\\apps\\.tmp_backup_995_library_1796501056974_peklp"
   },
   "records": {
     "D:\\trellis\\000.artists-dashboard\\apps\\995.library": {
       "targetDir": "D:\\trellis\\000.artists-dashboard\\apps\\995.library",
       "state": "COMPLETED",
-      "backupDir": "D:\\trellis\\000.artists-dashboard\\apps\\.tmp_backup_995_library_1796067002681_z3evg",
-      "stagingDir": "D:\\trellis\\000.artists-dashboard\\apps\\.tmp_staging_995_library_1796067002681_z3evg"
+      "backupDir": "D:\\trellis\\000.artists-dashboard\\apps\\.tmp_backup_995_library_1796501045465_pglzk",
+      "stagingDir": "D:\\trellis\\000.artists-dashboard\\apps\\.tmp_staging_995_library_1796501045465_pglzk"
     },
     "D:\\trellis\\000.cauldron-dashboard\\apps\\995.library": {
       "targetDir": "D:\\trellis\\000.cauldron-dashboard\\apps\\995.library",
       "state": "COMPLETED",
-      "backupDir": "D:\\trellis\\000.cauldron-dashboard\\apps\\.tmp_backup_995_library_1796067016968_1w2qx",
-      "stagingDir": "D:\\trellis\\000.cauldron-dashboard\\apps\\.tmp_staging_995_library_1796067016968_1w2qx"
+      "backupDir": "D:\\trellis\\000.cauldron-dashboard\\apps\\.tmp_backup_995_library_1796501046768_o4d51",
+      "stagingDir": "D:\\trellis\\000.cauldron-dashboard\\apps\\.tmp_staging_995_library_1796501046768_o4d51"
     },
     "D:\\trellis\\000.contact-bot\\apps\\995.library": {
       "targetDir": "D:\\trellis\\000.contact-bot\\apps\\995.library",
       "state": "COMPLETED",
-      "backupDir": "D:\\trellis\\000.contact-bot\\apps\\.tmp_backup_995_library_1796067024772_h2weq",
-      "stagingDir": "D:\\trellis\\000.contact-bot\\apps\\.tmp_staging_995_library_1796067024772_h2weq"
+      "backupDir": "D:\\trellis\\000.contact-bot\\apps\\.tmp_backup_995_library_1796501047926_cwq15",
+      "stagingDir": "D:\\trellis\\000.contact-bot\\apps\\.tmp_staging_995_library_1796501047926_cwq15"
     },
     "D:\\trellis\\000.goblin-gringotts\\apps\\995.library": {
       "targetDir": "D:\\trellis\\000.goblin-gringotts\\apps\\995.library",
       "state": "COMPLETED",
-      "backupDir": "D:\\trellis\\000.goblin-gringotts\\apps\\.tmp_backup_995_library_1796067033070_jkiu7",
-      "stagingDir": "D:\\trellis\\000.goblin-gringotts\\apps\\.tmp_staging_995_library_1796067033070_jkiu7"
+      "backupDir": "D:\\trellis\\000.goblin-gringotts\\apps\\.tmp_backup_995_library_1796501056974_peklp",
+      "stagingDir": "D:\\trellis\\000.goblin-gringotts\\apps\\.tmp_staging_995_library_1796501056974_peklp"
     },
     "D:\\trellis\\000.goblin-lore\\apps\\995.library": {
       "targetDir": "D:\\trellis\\000.goblin-lore\\apps\\995.library",
@@ -76,12 +76,24 @@
       "targetDir": "D:\\trellis\\000.series-sower-engine\\apps\\995.library",
       "state": "PENDING"
     },
+    "D:\\trellis\\000.series-sower-worker\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.series-sower-worker\\apps\\995.library",
+      "state": "PENDING"
+    },
     "D:\\trellis\\000.series-space\\apps\\995.library": {
       "targetDir": "D:\\trellis\\000.series-space\\apps\\995.library",
       "state": "PENDING"
     },
     "D:\\trellis\\000.series-time\\apps\\995.library": {
       "targetDir": "D:\\trellis\\000.series-time\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.worker-actor\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.worker-actor\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.worker-warden\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.worker-warden\\apps\\995.library",
       "state": "PENDING"
     },
     "D:\\trellis\\001.series-assets-audio\\apps\\995.library": {
@@ -105,6 +117,6 @@
       "state": "PENDING"
     }
   },
-  "createdAt": "2026-11-30T19:30:02.600Z",
-  "updatedAt": "2026-11-30T19:30:35.139Z"
+  "createdAt": "2026-12-05T20:04:04.465Z",
+  "updatedAt": "2026-12-05T20:04:17.669Z"
 }
